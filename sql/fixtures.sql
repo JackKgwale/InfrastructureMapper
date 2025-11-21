@@ -439,3 +439,26 @@ INSERT INTO segment_condition (
 ) VALUES (
     'Lindie', 'Under Repair', 'Currently under maintenance or construction'
 );
+
+--traffic lights
+
+--outage_report
+INSERT INTO traffic_light_status (last_update_by, status_name, description) VALUES
+('Jack', 'Fault(Power Failure)', 'Signal offline due to lack of electricity'),
+('Jack', 'Accident(Damaged)', 'Physical damage affecting operation');
+
+--traffic_light_condition
+INSERT INTO traffic_light_condition_lookup (last_update_by, condition_name, description) VALUES
+('Jack', 'Operational', 'Minor wear but fully functional'),
+('Jack', 'Damaged', 'Functional with but with some defects'),
+('Jack', 'Destroyed', 'Severely damaged, does not function at all');
+
+
+--signal_health_index
+INSERT INTO signal_health_index_lookup (
+    last_update_by, index_name, description
+) VALUES
+('Jack', 'Stable', 'Low failure frequency, minimal downtime'),
+('Jack', 'Occationally Off', 'Occasional issues but manageable'),
+('Jack', 'Frequently Off', 'Frequent breakdowns or faults');
+
